@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# Audio/video/temp files
+*.wav
+*.mp3
+*.mp4
+temp/
+
+# AI Models
+models/*.pth
+models/*.bin
+
+# VSCode
+.vscode/
+.pycharm/
+
+# Database
+*.sqlite3
